@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma de Implementação de Produto Digital</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-tasks"></i>
+                <h1>Cronograma de Implementação</h1>
+            </div>
+            <div class="project-info">
+                <h2>Produto Digital</h2>
+                <div class="overall-progress">
+                    <div class="progress-label">
+                        <span>Progresso Geral</span>
+                        <span id="overall-percentage">0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="overall-progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="project-summary">
+            <div class="summary-card">
+                <div class="summary-icon">
+                    <i class="fas fa-list-check"></i>
+                </div>
+                <div class="summary-info">
+                    <h3>Total de Etapas</h3>
+                    <p id="total-stages">5</p>
+                </div>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="summary-info">
+                    <h3>Etapas Concluídas</h3>
+                    <p id="completed-stages">0</p>
+                </div>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon">
+                    <i class="fas fa-spinner"></i>
+                </div>
+                <div class="summary-info">
+                    <h3>Em Andamento</h3>
+                    <p id="in-progress-stages">0</p>
+                </div>
+            </div>
+            <div class="summary-card">
+                <div class="summary-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="summary-info">
+                    <h3>Não Iniciadas</h3>
+                    <p id="not-started-stages">5</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="stages-container" id="stages-container">
+            <!-- As etapas serão inseridas aqui via JavaScript -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cronograma de Implementação de Produto Digital</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
